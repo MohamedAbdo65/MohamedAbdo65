@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0575E6,100:00F260&height=180&section=header&text=Welcome%20in%20My%20Profile,👋&fontSize=38&fontColor=ffffff&animation=fadeIn" alt="Header Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Mohamed Abdo — Data Analyst" width="100%" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## 🧭 About Me
 
-I'm a Data Analyst focused on turning raw data into clear, actionable business insights. I completed IBM Data Analyst Professional Certificate ,Google Data Analytics Professional Certificate and Microsoft Power BI Data analyst Professional Certificate. I'm currently building a hands-on project portfolio spanning Excel, SQL, and Python to complement my Power BI dashboard work.
+I'm a Data Analyst focused on turning raw data into clear, actionable business insights. I completed the IBM Data Analyst Professional Certificate, the Google Data Analytics Professional Certificate, and the Microsoft Power BI Data Analyst Professional Certificate. I'm currently building a hands-on project portfolio spanning Excel, SQL, and Python to complement my Power BI dashboard work.
 
 I'm actively looking for **Junior Data Analyst**, **Reporting Analyst**, or **BI Analyst** opportunities.
 
@@ -26,10 +26,10 @@ I'm actively looking for **Junior Data Analyst**, **Reporting Analyst**, or **BI
 ## 🛠️ Skills
 
 **Business Intelligence & Visualization**
-`Power BI` `DAX` `Power Query` `Data Modeling` `Data Wrangling` `Data Cleaning` `Web Scrabing`
+`Power BI` `DAX` `Power Query` `Data Modeling` `Data Wrangling` `Data Cleaning` `Web Scraping`
 
 **Data Analysis & Programming**
-`Python (Pandas,NumPy,Matplotlib,Seaborn,Plotly)` `SQL (CTEs, Window Functions, Joins)` `Exploratory Data Analysis`
+`Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)` `SQL (CTEs, Window Functions, Joins)` `Exploratory Data Analysis`
 
 **Spreadsheets**
 `Excel (Power Query, Power Pivot, PivotTables, Dashboards)`
@@ -40,12 +40,13 @@ I'm actively looking for **Junior Data Analyst**, **Reporting Analyst**, or **BI
 
 | Project | Description | Tools |
 |---|---|---|
-|Coffee Shop Sales | analyze dataset to gain Sales insights |Power Query ,Pivot Table ,Pivot Charts ,MS Excel|
-|Ads Marketing Campaign | analyze dataset to gain Ads Performance insights |Power Query ,Pivot Table ,Pivot Charts ,MS Excel|
-|Uber Rides | analyze dataset to gain Performance insights |Power Query ,Power BI ,Figma |
-|Task Management | analyze dataset to gain Performance insights |Power Query ,Power BI ,Figma |
-|Juice Shop Sales | analyze dataset to gain Sales insights |Power Query ,SQL ,Power BI ,Figma |
-> More projects coming soon as I continue building out this portfolio.
+| [Sales Analytics Pipeline](https://github.com/MohamedAbdo65/Sales-Analytics-Pipeline) | End-to-end pipeline: raw sales data (2022–2025) through Bronze → Silver → Gold star schema, with SQL business analysis and Python EDA | PostgreSQL, SQL, Python |
+| [Data Warehouse Project](https://github.com/MohamedAbdo65/Data_Warehouse_Project) | A modern data warehouse built with PostgreSQL | PostgreSQL, SQL |
+| [Data Analysis Projects — SQL](https://github.com/MohamedAbdo65/Data_Analysis_Projects_SQL) | SQL analysis projects | SQL |
+| [Analysis Projects — Power BI](https://github.com/MohamedAbdo65/Analysis-Projects-Using-Power-BI) | Power BI dashboards and reports | Power BI, Power Query |
+| [Analysis Projects — Excel](https://github.com/MohamedAbdo65/Analysis-Projects-Using-Excel) | Excel analysis projects, including Coffee Shop Sales and Ads Marketing Campaign | Excel, Power Query, PivotTables |
+| [Analysis Projects — Python](https://github.com/MohamedAbdo65/Analysis-Projects-Using-Python) | Python analysis projects | Python, Pandas |
+| [IBM Capstone Project](https://github.com/MohamedAbdo65/IBM-Capstone-Project) | Capstone project from the IBM Data Analyst Professional Certificate | — |
 
 ---
 
@@ -54,4 +55,5 @@ I'm actively looking for **Junior Data Analyst**, **Reporting Analyst**, or **BI
 - LinkedIn: [mohamed-abdo-15b923157](https://www.linkedin.com/in/mohamed-abdo-15b923157)
 
 ---
-⭐ *Open to  Data Analyst / Reporting Analyst / BI Analyst roles — feel free to reach out!*
+
+⭐ *Open to Data Analyst / Reporting Analyst / BI Analyst roles — feel free to reach out!*

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#071126"/><stop offset="1" stop-color="#19365a"/></linearGradient></defs>
+<rect width="2400" height="800" fill="url(#g)"/>
+<circle cx="2100" cy="90" r="350" fill="#38bdf8" opacity="0.14"/><circle cx="2225" cy="705" r="275" fill="#38bdf8" opacity="0.09"/>
+<rect x="110" y="150" width="40" height="500" rx="20" fill="#38bdf8"/>
+<text x="190" y="300" font-family="Arial, Helvetica, sans-serif" font-size="128" font-weight="700" fill="#f8fafc">MohamedAbdo65</text>
+<text x="192" y="430" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#38bdf8">Data Analyst</text>
+<rect x="190" y="520" width="760" height="76" rx="38" fill="#ffffff" fill-opacity="0.06" stroke="#38bdf8" stroke-width="3"/>
+<text x="218" y="570" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#ffffff">SQL  •  Python  •  Power BI  •  Excel</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">
+<rect x="1580" y="300" width="300" height="110" rx="18" fill="#0a1934" stroke="#38bdf8" stroke-width="3"/><text x="1730" y="368" fill="#ffffff">FACT_SALES</text>
+<rect x="1420" y="120" width="260" height="90" rx="16" fill="#0a1934" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="1550" y="178" fill="#cbd5e1">DIM_DATE</text>
+<rect x="1960" y="120" width="300" height="90" rx="16" fill="#0a1934" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="2110" y="178" fill="#cbd5e1">DIM_PRODUCT</text>
+<rect x="1420" y="520" width="320" height="90" rx="16" fill="#0a1934" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="1580" y="578" fill="#cbd5e1">DIM_CUSTOMER</text>
+<rect x="1960" y="520" width="320" height="90" rx="16" fill="#0a1934" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="2120" y="578" fill="#cbd5e1">DIM_LOCATION</text>
+<line x1="1550" y1="210" x2="1680" y2="300" stroke="#38bdf8" stroke-width="4"/>
+<line x1="2110" y1="210" x2="1800" y2="300" stroke="#38bdf8" stroke-width="4"/>
+<line x1="1580" y1="520" x2="1680" y2="410" stroke="#38bdf8" stroke-width="4"/>
+<line x1="2120" y1="520" x2="1800" y2="410" stroke="#38bdf8" stroke-width="4"/>
+</g></svg>
